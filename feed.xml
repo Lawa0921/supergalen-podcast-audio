@@ -3,7 +3,7 @@
   <channel>
     <title>營主蓋倫開發早報</title>
     <link>https://supergalen.com</link>
-    <atom:link href="https://lawa0921.github.io/supergalen-podcast-audio/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://podcast.supergalen.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>獨立遊戲開發者營主蓋倫的 5 分鐘 AI 與開發實測早報。由本人撰稿實測，搭配本人授權克隆聲線錄製，聊聊 Godot、3D/2D 開源工具、AI Agent 工作流與遊戲圈實務觀察。</description>
     <language>zh-TW</language>
     <copyright>© 2026 SuperGalen</copyright>
@@ -18,9 +18,9 @@
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology" />
-    <itunes:image href="https://lawa0921.github.io/supergalen-podcast-audio/cover.jpg" />
+    <itunes:image href="https://podcast.supergalen.com/cover.jpg" />
     <image>
-      <url>https://lawa0921.github.io/supergalen-podcast-audio/cover.jpg</url>
+      <url>https://podcast.supergalen.com/cover.jpg</url>
       <title>營主蓋倫開發早報</title>
       <link>https://supergalen.com</link>
     </image>
@@ -54,7 +54,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>03:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://lawa0921.github.io/supergalen-podcast-audio/cover.jpg" />
+      <itunes:image href="https://podcast.supergalen.com/cover.jpg" />
     </item>
   </channel>
 </rss>
