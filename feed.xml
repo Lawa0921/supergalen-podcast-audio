@@ -7,7 +7,7 @@
     <description>獨立遊戲開發者營主蓋倫的 5 分鐘 AI 與開發實測早報。由本人撰稿實測，搭配本人授權克隆聲線錄製，聊聊 Godot、3D/2D 開源工具、AI Agent 工作流與遊戲圈實務觀察。</description>
     <language>zh-TW</language>
     <copyright>© 2026 SuperGalen</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 03:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:00:00 GMT</lastBuildDate>
     <itunes:author>SuperGalen 營主蓋倫</itunes:author>
     <itunes:subtitle>獨立遊戲開發者營主蓋倫的 5 分鐘 AI 與開發實測早報。由本人撰稿實測，搭配本人授權克隆聲線錄製，聊聊 Godot、3D/2D 開源工具、AI Agent 工作流與遊戲圈實務觀察。</itunes:subtitle>
     <itunes:summary>獨立遊戲開發者營主蓋倫的 5 分鐘 AI 與開發實測早報。由本人撰稿實測，搭配本人授權克隆聲線錄製，聊聊 Godot、3D/2D 開源工具、AI Agent 工作流與遊戲圈實務觀察。</itunes:summary>
@@ -24,6 +24,47 @@
       <title>營主蓋倫開發早報</title>
       <link>https://supergalen.com</link>
     </image>
+    <item>
+      <title>EP.02｜0.3 秒抓 AI 味 akapen、Rust hyper 86 份資安通報只中 1 份、Claude 偷讀 SKILL 與自架 Podcast 破 Cloudflare 403</title>
+      <description>本集由蓋倫撰稿實測、搭配本人授權克隆聲線錄製。
+
+本集四個主題：
+1. 日本開源紅筆 CLI akapen 本機實測：純 Python 3.13 零依賴，300 毫秒抓出 4 條繁中 AI 腔違規詞，還懂得忽略正常詞。
+2. Rust hyper 維護者公開 2026 資安海嘯數據：全年 86 份通報只有 1 份真漏洞，56 份全是 AI 生成誤報。
+3. Claude Code 偷讀 SKILL.md 邊界實測：清單被壓縮到只剩名稱時，專案內技能 3/3 全中、專案外全域技能直接掉到 0/3（本機全域塞了 60 個共 41,424 字）。
+4. Build-in-Public 實戰：自架 Podcast RSS 被 Cloudflare 免費版 Bot Fight Mode 擋死吃 403，改用灰雲 DNS-only 子網域 podcast.supergalen.com ＋ GitHub Pages ＋ 公開 Release 0 元打通 YouTube / Spotify / KKBOX。
+
+免費遊戲、Discord 基地與節目傳送門：https://supergalen.com/go</description>
+      <content:encoded><![CDATA[本集由蓋倫撰稿實測、搭配本人授權克隆聲線錄製。
+
+本集四個主題：
+1. 日本開源紅筆 CLI akapen 本機實測：純 Python 3.13 零依賴，300 毫秒抓出 4 條繁中 AI 腔違規詞，還懂得忽略正常詞。
+2. Rust hyper 維護者公開 2026 資安海嘯數據：全年 86 份通報只有 1 份真漏洞，56 份全是 AI 生成誤報。
+3. Claude Code 偷讀 SKILL.md 邊界實測：清單被壓縮到只剩名稱時，專案內技能 3/3 全中、專案外全域技能直接掉到 0/3（本機全域塞了 60 個共 41,424 字）。
+4. Build-in-Public 實戰：自架 Podcast RSS 被 Cloudflare 免費版 Bot Fight Mode 擋死吃 403，改用灰雲 DNS-only 子網域 podcast.supergalen.com ＋ GitHub Pages ＋ 公開 Release 0 元打通 YouTube / Spotify / KKBOX。
+
+免費遊戲、Discord 基地與節目傳送門：https://supergalen.com/go]]></content:encoded>
+      <link>https://supergalen.com/go</link>
+      <guid isPermaLink="false">supergalen-podcast-ep002</guid>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/Lawa0921/supergalen-podcast-audio/releases/download/podcast-audio/ep002-supergalen-dev-daily.mp3" length="4493941" type="audio/mpeg" />
+      <itunes:title>EP.02｜0.3 秒抓 AI 味 akapen、Rust hyper 86 份資安通報只中 1 份、Claude 偷讀 SKILL 與自架 Podcast 破 Cloudflare 403</itunes:title>
+      <itunes:author>SuperGalen 營主蓋倫</itunes:author>
+      <itunes:summary>本集由蓋倫撰稿實測、搭配本人授權克隆聲線錄製。
+
+本集四個主題：
+1. 日本開源紅筆 CLI akapen 本機實測：純 Python 3.13 零依賴，300 毫秒抓出 4 條繁中 AI 腔違規詞，還懂得忽略正常詞。
+2. Rust hyper 維護者公開 2026 資安海嘯數據：全年 86 份通報只有 1 份真漏洞，56 份全是 AI 生成誤報。
+3. Claude Code 偷讀 SKILL.md 邊界實測：清單被壓縮到只剩名稱時，專案內技能 3/3 全中、專案外全域技能直接掉到 0/3（本機全域塞了 60 個共 41,424 字）。
+4. Build-in-Public 實戰：自架 Podcast RSS 被 Cloudflare 免費版 Bot Fight Mode 擋死吃 403，改用灰雲 DNS-only 子網域 podcast.supergalen.com ＋ GitHub Pages ＋ 公開 Release 0 元打通 YouTube / Spotify / KKBOX。
+
+免費遊戲、Discord 基地與節目傳送門：https://supergalen.com/go</itunes:summary>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>03:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://podcast.supergalen.com/cover.jpg" />
+    </item>
     <item>
       <title>EP.01｜一天翻完 4.5 萬句活俠傳 MOD、獨遊被 AI 抄走退坑、51ms 純 Rust 3D 引擎 Sculta 實測</title>
       <description>本集由蓋倫撰稿實測、搭配本人授權克隆聲線錄製。
