@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>營主蓋倫開發早報</title>
+    <link>https://supergalen.com</link>
+    <atom:link href="https://lawa0921.github.io/supergalen-podcast-audio/feed.xml" rel="self" type="application/rss+xml" />
+    <description>獨立遊戲開發者營主蓋倫的 5 分鐘 AI 與開發實測早報。由本人撰稿實測，搭配本人授權克隆聲線錄製，聊聊 Godot、3D/2D 開源工具、AI Agent 工作流與遊戲圈實務觀察。</description>
+    <language>zh-TW</language>
+    <copyright>© 2026 SuperGalen</copyright>
+    <lastBuildDate>Wed, 23 Dec 2026 03:30:00 GMT</lastBuildDate>
+    <itunes:author>SuperGalen 營主蓋倫</itunes:author>
+    <itunes:subtitle>獨立遊戲開發者營主蓋倫的 5 分鐘 AI 與開發實測早報。由本人撰稿實測，搭配本人授權克隆聲線錄製，聊聊 Godot、3D/2D 開源工具、AI Agent 工作流與遊戲圈實務觀察。</itunes:subtitle>
+    <itunes:summary>獨立遊戲開發者營主蓋倫的 5 分鐘 AI 與開發實測早報。由本人撰稿實測，搭配本人授權克隆聲線錄製，聊聊 Godot、3D/2D 開源工具、AI Agent 工作流與遊戲圈實務觀察。</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>SuperGalen</itunes:name>
+      <itunes:email>bag571ivy3470@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology" />
+    <itunes:image href="https://lawa0921.github.io/supergalen-podcast-audio/cover.jpg" />
+    <image>
+      <url>https://lawa0921.github.io/supergalen-podcast-audio/cover.jpg</url>
+      <title>營主蓋倫開發早報</title>
+      <link>https://supergalen.com</link>
+    </image>
+    <item>
+      <title>EP.01｜一天翻完 4.5 萬句活俠傳 MOD、獨遊被 AI 抄走退坑、51ms 純 Rust 3D 引擎 Sculta 實測</title>
+      <description>本集由蓋倫撰稿實測、搭配本人授權克隆聲線錄製。
+
+本集三個主題：
+1. 用 Claude 搭 agy 一天跑完《活俠傳》夏靈犀 MOD 三語 45,000+ 句在地化與實機顯示修復的工程作法。
+2. 獨遊開發者 Rozz Games 五年心血《SPGP》被網友丟進 ChatGPT 二十分鐘抄走嘲諷退坑：重度用 AI 的開發者怎麼看。
+3. 本機實測 GitHub 3.6 萬星純 Rust 無頭 3D 引擎 Sculta：免開 Blender、51 毫秒生出《星燈迷宮》星燈提燈與寶箱 GLB＋四視圖（並提醒 sculta.cc 為假網站）。</description>
+      <content:encoded><![CDATA[本集由蓋倫撰稿實測、搭配本人授權克隆聲線錄製。
+
+本集三個主題：
+1. 用 Claude 搭 agy 一天跑完《活俠傳》夏靈犀 MOD 三語 45,000+ 句在地化與實機顯示修復的工程作法。
+2. 獨遊開發者 Rozz Games 五年心血《SPGP》被網友丟進 ChatGPT 二十分鐘抄走嘲諷退坑：重度用 AI 的開發者怎麼看。
+3. 本機實測 GitHub 3.6 萬星純 Rust 無頭 3D 引擎 Sculta：免開 Blender、51 毫秒生出《星燈迷宮》星燈提燈與寶箱 GLB＋四視圖（並提醒 sculta.cc 為假網站）。]]></content:encoded>
+      <link>https://supergalen.com</link>
+      <guid isPermaLink="false">supergalen-podcast-ep001</guid>
+      <pubDate>Wed, 23 Dec 2026 03:30:00 GMT</pubDate>
+      <enclosure url="https://github.com/Lawa0921/supergalen-podcast-audio/releases/download/podcast-audio/ep001-supergalen-dev-daily.mp3" length="5172525" type="audio/mpeg" />
+      <itunes:title>EP.01｜一天翻完 4.5 萬句活俠傳 MOD、獨遊被 AI 抄走退坑、51ms 純 Rust 3D 引擎 Sculta 實測</itunes:title>
+      <itunes:author>SuperGalen 營主蓋倫</itunes:author>
+      <itunes:summary>本集由蓋倫撰稿實測、搭配本人授權克隆聲線錄製。
+
+本集三個主題：
+1. 用 Claude 搭 agy 一天跑完《活俠傳》夏靈犀 MOD 三語 45,000+ 句在地化與實機顯示修復的工程作法。
+2. 獨遊開發者 Rozz Games 五年心血《SPGP》被網友丟進 ChatGPT 二十分鐘抄走嘲諷退坑：重度用 AI 的開發者怎麼看。
+3. 本機實測 GitHub 3.6 萬星純 Rust 無頭 3D 引擎 Sculta：免開 Blender、51 毫秒生出《星燈迷宮》星燈提燈與寶箱 GLB＋四視圖（並提醒 sculta.cc 為假網站）。</itunes:summary>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>03:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://lawa0921.github.io/supergalen-podcast-audio/cover.jpg" />
+    </item>
+  </channel>
+</rss>
