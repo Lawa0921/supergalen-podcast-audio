@@ -7,7 +7,7 @@
     <description>獨立遊戲開發者營主蓋倫的 5 分鐘 AI 與開發實測早報。由本人撰稿實測，搭配本人授權克隆聲線錄製，聊聊 Godot、3D/2D 開源工具、AI Agent 工作流與遊戲圈實務觀察。</description>
     <language>zh-TW</language>
     <copyright>© 2026 SuperGalen</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <podcast:locked>no</podcast:locked>
     <itunes:author>SuperGalen 營主蓋倫</itunes:author>
     <itunes:subtitle>獨立遊戲開發者營主蓋倫的 5 分鐘 AI 與開發實測早報。由本人撰稿實測，搭配本人授權克隆聲線錄製，聊聊 Godot、3D/2D 開源工具、AI Agent 工作流與遊戲圈實務觀察。</itunes:subtitle>
@@ -27,6 +27,47 @@
       <title>營主蓋倫開發早報｜AI 工程實測與獨立遊戲開發</title>
       <link>https://supergalen.com</link>
     </image>
+    <item>
+      <title>EP.03｜三開 Opus 5.6 過夜拆《星燈迷宮》、罵 AI 多燒 1.43 倍 Token、ZOZO Rust Oxc＋worktree 127.0.0.2、Godot 上家機免費</title>
+      <description>本集由蓋倫撰稿實測、搭配本人授權克隆聲線錄製。
+
+本集四個主題：
+1. Build-in-Public 實戰：三開 Claude Opus 5.6 平行過夜拆出《星燈迷宮》獨立遊戲倉（21,196 檔、25,855 項測試通過）、前 3 層免費網頁體驗版加存檔匯出與 Windows 獨立封測包，正式往 Steam 單機版推進。
+2. 日本 Zenn 超過 3,000 次 Claude 實測：對 AI 沒禮貌答對率沒變，但思考 Token 暴衝 1.43 倍，塞錯專家角色更燒到 1.63 倍，唯一拉高 4.1% 答對率是關思考模式時問題貼兩遍。
+3. 兩個直接抄走的工程招數：ZOZO 把 8,000 檔 Next.js 換 Rust Oxc（6 分鐘壓到 1 分半，Prettier 換 Oxfmt 只要三行指令）；Knowledge Work 多開 git worktree 不改 Port 改綁 127.0.0.x 本機迴路 IP。
+4. 獨立遊戲圈大消息：W4 Games 將原本一年 800～2,000 美金的 Godot 家機移植技術整套捐贈 Godot Foundation，預計 2027 免費開放給過審開發者。
+
+免費遊戲、Discord 基地與節目傳送門：https://supergalen.com/go</description>
+      <content:encoded><![CDATA[本集由蓋倫撰稿實測、搭配本人授權克隆聲線錄製。
+
+本集四個主題：
+1. Build-in-Public 實戰：三開 Claude Opus 5.6 平行過夜拆出《星燈迷宮》獨立遊戲倉（21,196 檔、25,855 項測試通過）、前 3 層免費網頁體驗版加存檔匯出與 Windows 獨立封測包，正式往 Steam 單機版推進。
+2. 日本 Zenn 超過 3,000 次 Claude 實測：對 AI 沒禮貌答對率沒變，但思考 Token 暴衝 1.43 倍，塞錯專家角色更燒到 1.63 倍，唯一拉高 4.1% 答對率是關思考模式時問題貼兩遍。
+3. 兩個直接抄走的工程招數：ZOZO 把 8,000 檔 Next.js 換 Rust Oxc（6 分鐘壓到 1 分半，Prettier 換 Oxfmt 只要三行指令）；Knowledge Work 多開 git worktree 不改 Port 改綁 127.0.0.x 本機迴路 IP。
+4. 獨立遊戲圈大消息：W4 Games 將原本一年 800～2,000 美金的 Godot 家機移植技術整套捐贈 Godot Foundation，預計 2027 免費開放給過審開發者。
+
+免費遊戲、Discord 基地與節目傳送門：https://supergalen.com/go]]></content:encoded>
+      <link>https://supergalen.com/go</link>
+      <guid isPermaLink="false">supergalen-podcast-ep003</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://github.com/Lawa0921/supergalen-podcast-audio/releases/download/podcast-audio/ep003-supergalen-dev-daily.mp3" length="5226669" type="audio/mpeg" />
+      <itunes:title>EP.03｜三開 Opus 5.6 過夜拆《星燈迷宮》、罵 AI 多燒 1.43 倍 Token、ZOZO Rust Oxc＋worktree 127.0.0.2、Godot 上家機免費</itunes:title>
+      <itunes:author>SuperGalen 營主蓋倫</itunes:author>
+      <itunes:summary>本集由蓋倫撰稿實測、搭配本人授權克隆聲線錄製。
+
+本集四個主題：
+1. Build-in-Public 實戰：三開 Claude Opus 5.6 平行過夜拆出《星燈迷宮》獨立遊戲倉（21,196 檔、25,855 項測試通過）、前 3 層免費網頁體驗版加存檔匯出與 Windows 獨立封測包，正式往 Steam 單機版推進。
+2. 日本 Zenn 超過 3,000 次 Claude 實測：對 AI 沒禮貌答對率沒變，但思考 Token 暴衝 1.43 倍，塞錯專家角色更燒到 1.63 倍，唯一拉高 4.1% 答對率是關思考模式時問題貼兩遍。
+3. 兩個直接抄走的工程招數：ZOZO 把 8,000 檔 Next.js 換 Rust Oxc（6 分鐘壓到 1 分半，Prettier 換 Oxfmt 只要三行指令）；Knowledge Work 多開 git worktree 不改 Port 改綁 127.0.0.x 本機迴路 IP。
+4. 獨立遊戲圈大消息：W4 Games 將原本一年 800～2,000 美金的 Godot 家機移植技術整套捐贈 Godot Foundation，預計 2027 免費開放給過審開發者。
+
+免費遊戲、Discord 基地與節目傳送門：https://supergalen.com/go</itunes:summary>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>03:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://podcast.supergalen.com/cover.jpg" />
+    </item>
     <item>
       <title>EP.02｜0.3 秒抓 AI 味 akapen、Rust hyper 86 份資安通報只中 1 份、Claude 偷讀 SKILL 與自架 Podcast 破 Cloudflare 403</title>
       <description>本集由蓋倫撰稿實測、搭配本人授權克隆聲線錄製。
