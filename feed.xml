@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
-    <title>營主蓋倫開發早報</title>
+    <title>營主蓋倫開發早報｜AI 工程實測與獨立遊戲開發</title>
     <link>https://supergalen.com</link>
     <atom:link href="https://podcast.supergalen.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>獨立遊戲開發者營主蓋倫的 5 分鐘 AI 與開發實測早報。由本人撰稿實測，搭配本人授權克隆聲線錄製，聊聊 Godot、3D/2D 開源工具、AI Agent 工作流與遊戲圈實務觀察。</description>
     <language>zh-TW</language>
     <copyright>© 2026 SuperGalen</copyright>
     <lastBuildDate>Wed, 23 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <podcast:locked>no</podcast:locked>
     <itunes:author>SuperGalen 營主蓋倫</itunes:author>
     <itunes:subtitle>獨立遊戲開發者營主蓋倫的 5 分鐘 AI 與開發實測早報。由本人撰稿實測，搭配本人授權克隆聲線錄製，聊聊 Godot、3D/2D 開源工具、AI Agent 工作流與遊戲圈實務觀察。</itunes:subtitle>
     <itunes:summary>獨立遊戲開發者營主蓋倫的 5 分鐘 AI 與開發實測早報。由本人撰稿實測，搭配本人授權克隆聲線錄製，聊聊 Godot、3D/2D 開源工具、AI Agent 工作流與遊戲圈實務觀察。</itunes:summary>
@@ -17,11 +18,13 @@
       <itunes:email>bag571ivy3470@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:category text="Technology" />
+    <itunes:category text="Technology">
+      <itunes:category text="Tech News" />
+    </itunes:category>
     <itunes:image href="https://podcast.supergalen.com/cover.jpg" />
     <image>
       <url>https://podcast.supergalen.com/cover.jpg</url>
-      <title>營主蓋倫開發早報</title>
+      <title>營主蓋倫開發早報｜AI 工程實測與獨立遊戲開發</title>
       <link>https://supergalen.com</link>
     </image>
     <item>
